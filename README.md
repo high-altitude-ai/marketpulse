@@ -1,6 +1,7 @@
 # MarketPulse 📡
 
 > **Real-time data aggregator for prediction markets — news, sentiment & LLM briefs**
+> 🚧 **Concept / design document** — the code for this project is not published yet. This README describes the target design.
 
 [![Python](https://img.shields.io/badge/Python-3.12-3572A5?style=flat-square)](https://python.org)
 [![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)]()
